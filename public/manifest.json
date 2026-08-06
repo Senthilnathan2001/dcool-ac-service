@@ -1,0 +1,16 @@
+{
+  "short_name": "DCool",
+  "name": "D Cool Service Center",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0A2540",
+  "display": "standalone",
+  "orientation": "portrait"
+}
