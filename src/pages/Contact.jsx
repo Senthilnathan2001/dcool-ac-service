@@ -335,18 +335,54 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Full Size Google Maps Embed */}
-        <div className="w-full h-[400px] border-t border-slate-100 overflow-hidden shadow-inner relative">
-          <iframe
-            src={companyDetails.location.googleMapsEmbedUrl}
-            width="100%"
-            height="100%"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title={`${companyDetails.name} Complete Map`}
-          ></iframe>
+        {/* Full Size Google Maps Embed with Floating Directions UI */}
+        <div className="w-full relative bg-slate-900 border-t border-slate-200">
+          <div className="w-full h-[450px] overflow-hidden">
+            <iframe
+              src={companyDetails.location.googleMapsEmbedUrl}
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title={`${companyDetails.name} Location Map`}
+            ></iframe>
+          </div>
+
+          {/* Floating Directions Card Overlay */}
+          <div className="absolute bottom-6 left-4 right-4 sm:left-8 sm:right-auto max-w-md bg-white/95 backdrop-blur-md p-5 rounded-3xl shadow-2xl border border-slate-200/80 z-10 select-none">
+            <div className="flex items-start gap-3.5 mb-3">
+              <div className="w-10 h-10 rounded-2xl bg-accent text-white flex items-center justify-center flex-shrink-0 shadow-md">
+                <FiMapPin className="w-5 h-5" />
+              </div>
+              <div>
+                <h4 className="font-extrabold text-primary text-base leading-tight">
+                  {companyDetails.name}
+                </h4>
+                <p className="text-xs text-slate-500 font-medium mt-0.5">
+                  {companyDetails.address.street}, {companyDetails.address.city} - {companyDetails.address.zipCode}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-2.5 pt-2 border-t border-slate-100">
+              <a
+                href={companyDetails.location.googleMapsDirectionUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 bg-accent hover:bg-accent-dark text-white font-extrabold text-xs rounded-xl shadow-sm transition-all cursor-pointer"
+              >
+                <FiMapPin className="w-4 h-4" /> Get Directions
+              </a>
+              <button
+                onClick={callNow}
+                className="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 bg-primary hover:bg-primary-light text-white font-extrabold text-xs rounded-xl transition-all cursor-pointer"
+              >
+                <FiPhone className="w-3.5 h-3.5" /> Call Office
+              </button>
+            </div>
+          </div>
         </div>
       </section>
     </>
