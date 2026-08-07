@@ -83,7 +83,7 @@ const Brands = () => {
         {/* Section Header */}
         <div className="text-center mb-12">
           <span className="text-xs font-bold uppercase tracking-widest text-accent px-3 py-1 bg-accent/10 rounded-full">
-            All Major Brands Supported
+            All Brands Supported
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-primary mt-4 mb-3 tracking-tight">
             Appliance Brands We Repair &amp; Service
@@ -94,7 +94,7 @@ const Brands = () => {
         </div>
 
         {/* Brand Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 gap-4 mb-12">
+        <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-8 gap-4 mb-12">
           {brandsData.map((brand, idx) => (
             <BrandCard key={brand.id} brand={brand} delay={idx * 0.03} />
           ))}

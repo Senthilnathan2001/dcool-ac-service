@@ -138,11 +138,11 @@ const Brands = () => {
               16 Major Appliance Brands Serviced in Karaikudi
             </h1>
             <p className="text-sm md:text-base leading-relaxed text-neutral-gray mt-4">
-              We service, install, gas charge, and repair air conditioners, refrigerators, and washing machines for all leading brands using factory-recommended procedures and 100% original OEM spare parts.
+              We repair, install, and service Daikin, LG, Samsung, Voltas, Blue Star, Carrier, O General, Hitachi, Mitsubishi, Panasonic, Godrej, Whirlpool, Lloyd, Haier, IFB &amp; Toshiba — all with 100% genuine OEM spare parts.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 gap-4 mb-12">
+          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-8 gap-4 mb-12">
             {brandsData.map((brand, idx) => {
               const config = brandColors[brand.name] || { bg: "bg-slate-50", border: "border-slate-200", text: "text-slate-700", badge: "bg-slate-100 text-slate-700", certified: false };
               return (

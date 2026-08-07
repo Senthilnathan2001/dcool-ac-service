@@ -20,17 +20,17 @@ const Gallery = () => {
 
   const galleryItems = [
     { id: 1, title: "Split AC Gas Charging (R-32)", location: "Sekkalai Road, Karaikudi", category: "AC Gas Filling", image: "/images/ac-gas-charging.jpg" },
-    { id: 2, title: "Washing Machine Tub Chemical Cleaning", location: "Subramaniyapuram, Karaikudi", category: "Washing Machine", image: "https://images.pexels.com/photos/8774414/pexels-photo-8774414.jpeg?auto=compress&cs=tinysrgb&w=800" },
-    { id: 3, title: "Single Door Fridge Gas Charging", location: "Devakottai, Karaikudi", category: "Refrigerator", image: "https://images.unsplash.com/photo-1571175487738-f15b4f66a949?auto=format&fit=crop&w=800&q=80" },
+    { id: 2, title: "Washing Machine Drum Bearing Repair", location: "Subramaniyapuram, Karaikudi", category: "Washing Machine", image: "/images/washing-machine-repair.jpg" },
+    { id: 3, title: "Double Door Refrigerator Compressor Fix", location: "Devakottai, Karaikudi", category: "Refrigerator", image: "/images/fridge-repair.jpg" },
     { id: 4, title: "Inverter AC Condenser Bracket Fitting", location: "Kottaiyur, Karaikudi", category: "AC Installation", image: "/images/ac-installation.jpg" },
-    { id: 5, title: "Window AC Jet Pump Wet Wash", location: "New Town, Karaikudi", category: "AC Repair", image: "/images/ac-cleaning.jpg" },
-    { id: 6, title: "Double Door Defrost Sensor Troubleshooting", location: "College Road, Karaikudi", category: "Refrigerator", image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" },
-    { id: 7, title: "Split AC Compressor Bracket Installation", location: "Senjai, Karaikudi", category: "AC Installation", image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" },
-    { id: 8, title: "AC Evaporator Leak Brazing & Repair", location: "Alagappapuram, Karaikudi", category: "AC Repair", image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" },
-    { id: 9, title: "Washing Machine Suspension Damper Fitting", location: "Railway Station Area, Karaikudi", category: "Washing Machine", image: "https://images.pexels.com/photos/8774555/pexels-photo-8774555.jpeg?auto=compress&cs=tinysrgb&w=800" },
-    { id: 10, title: "Cassette AC Filter Deep Clean", location: "Subramaniyapuram, Karaikudi", category: "AC Repair", image: "/images/hero-bg.jpg" },
-    { id: 11, title: "New Daikin Inverter AC Setup", location: "Pallathur, Sivaganga", category: "AC Installation", image: "https://images.unsplash.com/photo-1621905252507-b354bc25edac?auto=format&fit=crop&w=800&q=80" },
-    { id: 12, title: "LG Side-by-Side Fridge Repair", location: "Kottaiyur, Karaikudi", category: "Refrigerator", image: "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=800&q=80" },
+    { id: 5, title: "Window AC Jet Pump Deep Wet Wash", location: "New Town, Karaikudi", category: "AC Repair", image: "/images/ac-cleaning.jpg" },
+    { id: 6, title: "AC Inverter PCB Diagnostics & Repair", location: "College Road, Karaikudi", category: "AC Repair", image: "/images/inverter-ac-repair.jpg" },
+    { id: 7, title: "Split AC Water Leakage Drain Fix", location: "Senjai, Karaikudi", category: "AC Repair", image: "/images/ac-water-leakage.jpg" },
+    { id: 8, title: "AC Repair & Fault Diagnostics", location: "Alagappapuram, Karaikudi", category: "AC Repair", image: "/images/ac-repair-diagnostic.jpg" },
+    { id: 9, title: "Multi-Appliance Health Checkup", location: "Railway Station Area, Karaikudi", category: "AC Repair", image: "/images/general-diagnostics.jpg" },
+    { id: 10, title: "Cassette AC Deep Filter Clean", location: "Subramaniyapuram, Karaikudi", category: "AC Installation", image: "/images/ac-types/cassette.png" },
+    { id: 11, title: "Window AC Summer Service", location: "Pallathur, Sivaganga", category: "AC Installation", image: "/images/ac-types/window.png" },
+    { id: 12, title: "Inverter Split AC Annual Maintenance", location: "Kottaiyur, Karaikudi", category: "AC Gas Filling", image: "/images/ac-types/inverter.png" },
   ];
 
   const filteredItems = filter === "All" ? galleryItems : galleryItems.filter((item) => item.category === filter);
