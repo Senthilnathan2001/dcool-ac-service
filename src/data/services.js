@@ -7,7 +7,7 @@ export const servicesData = [
     longDesc: "D Cool Service Center provides reliable, secure, and energy-efficient air conditioner installation and uninstallation services in Karaikudi. Whether you are setting up a brand-new indoor unit or relocating an existing outdoor condenser, our certified technicians ensure precise bracket mounting, piping alignments, and strict vacuuming processes to prevent refrigerant leaks.",
     icon: "installation",
     priceStarting: "₹1,500",
-    image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80",
+    image: "/images/ac-installation.jpg",
     benefits: [
       "Optimal cooling efficiency due to correct placement and piping angle.",
       "Minimized risk of future gas leakage or copper pipe bending.",
@@ -40,7 +40,7 @@ export const servicesData = [
     longDesc: "If your AC is not blowing cold air, making grinding noises, or tripping your circuit breaker, our technicians are ready to help. We troubleshoot electrical boards (PCBs), replace faulty relays, check compressor health, and fix fan motors, restoring your cooling comfort on the very same day.",
     icon: "repair",
     priceStarting: "₹600",
-    image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    image: "/images/ac-repair-diagnostic.jpg",
     benefits: [
       "Accurate diagnostic check to identify the exact root cause of failure.",
       "Prompt repairs that prevent compressor damage and costly replacements.",
@@ -73,7 +73,7 @@ export const servicesData = [
     longDesc: "Refrigerant loss is a primary reason for cooling failure. We perform systematic pressure testing using nitrogen, locate copper micro-leaks, perform high-grade brazing, and recharge gas to the exact manufacturer-specified levels. We support all common gases including R-22, R-32, and R-410a.",
     icon: "gas",
     priceStarting: "₹3,350",
-    image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80",
+    image: "/images/ac-gas-charging.jpg",
     benefits: [
       "Quick restoration of ice-cold air output.",
       "Safe and certified gas handling practices preventing ambient fire hazards.",
@@ -106,7 +106,7 @@ export const servicesData = [
     longDesc: "Dust, mold, and algae block airflow, lower efficiency, and trigger health issues. Our full water service utilizes high-pressure jet pumps to deep clean cooling fins, blowers, outer cabinets, and drain pipes, increasing efficiency and improving room air quality.",
     icon: "maintenance",
     priceStarting: "₹650",
-    image: "https://images.unsplash.com/photo-1621905252507-b354bc25edac?auto=format&fit=crop&w=800&q=80",
+    image: "/images/ac-cleaning.jpg",
     benefits: [
       "Up to 30% increase in cooling speed and room coverage.",
       "Removal of bad odors, mold, dust mites, and bacteria.",
@@ -139,7 +139,7 @@ export const servicesData = [
     longDesc: "Dripping water from your indoor unit can damage wallpapers, paint, and electronic appliances below. Water leakage is caused by blocked drain lines, frozen coils, or poor unit installation angles. Our team flushes drain lines, seals cracks, and restores proper unit alignment to ensure smooth condensation drainage.",
     icon: "water-leakage",
     priceStarting: "₹600",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+    image: "/images/ac-water-leakage.jpg",
     benefits: [
       "Stops water damage to walls, home furniture, and electronic systems.",
       "Eliminates pool water breeding mosquitoes or causing mold smells.",
@@ -172,7 +172,7 @@ export const servicesData = [
     longDesc: "Inverter air conditioners use complex PCB micro-controllers to regulate compressor speed. This makes them highly energy-efficient, but susceptible to voltage surges and sensor breakdowns. D Cool specializes in inverter AC board level diagnostic checks, communications troubleshooting, and high-precision repairs.",
     icon: "inverter",
     priceStarting: "₹650",
-    image: "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=800&q=80",
+    image: "/images/inverter-ac-repair.jpg",
     benefits: [
       "Avoids expensive PCB replacement by repairing circuits at a fraction of the cost.",
       "Restores precise temperature control and energy savings.",
@@ -205,7 +205,7 @@ export const servicesData = [
     longDesc: "Is your fridge not cooling, or making loud clicking noises? Our doorstep refrigerator service in Karaikudi resolves compressor issues, gas leaks, faulty thermostats, defrost timer failures, and sensor defects. We work on all major models (Single Door, Double Door, Side-by-Side, Frost-free).",
     icon: "fridge",
     priceStarting: "₹600",
-    image: "https://images.unsplash.com/photo-1571175487738-f15b4f66a949?auto=format&fit=crop&w=800&q=80",
+    image: "/images/fridge-repair.jpg",
     benefits: [
       "Prevents food spoilage by restoring cooling within hours.",
       "Fixes loud compressor hums and vibration noises.",
@@ -238,7 +238,7 @@ export const servicesData = [
     longDesc: "We provide professional repair and chemical wash services for top-load, front-load, fully automatic, and semi-automatic washing machines. Whether your machine is vibrating excessively, not draining water, or showing PCB error codes, our local mechanics will troubleshoot and fix the issue.",
     icon: "washing-machine",
     priceStarting: "₹600",
-    image: "https://images.pexels.com/photos/8774444/pexels-photo-8774444.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "/images/washing-machine-repair.jpg",
     benefits: [
       "Cleans built-up scale, mold, and detergent residue from the tub.",
       "Fixes loud drum spinning sounds and belt vibrations.",
@@ -271,7 +271,7 @@ export const servicesData = [
     longDesc: "D Cool Service Center offers a multi-appliance health checkup. If you want to evaluate your old AC's gas pressure, check if your washing machine belt is loose, or test if your refrigerator is drawing normal current, our general diagnostics visit covers it. We perform checkups, clean filters, and give you an expert health report.",
     icon: "general",
     priceStarting: "₹300",
-    image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80",
+    image: "/images/general-diagnostics.jpg",
     benefits: [
       "Early warning identification of minor issues before major breakdowns.",
       "Restores appliance safety checks (grounding, leakage currents).",
