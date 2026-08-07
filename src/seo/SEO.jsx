@@ -1,9 +1,10 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
 import { seoConfig } from "./seoConfig";
+import { companyDetails } from "../data/company";
 
 /**
- * Reusable SEO Helmet Component
+ * Reusable SEO Helmet Component with full professional implementation
  * @param {Object} props
  * @param {string} [props.title]
  * @param {string} [props.description]
@@ -11,7 +12,11 @@ import { seoConfig } from "./seoConfig";
  * @param {string} [props.canonical]
  * @param {string} [props.ogImage]
  * @param {boolean} [props.isHomePage=false]
- * @param {Array<{name: string, path: string}>} [props.breadcrumbs]
+ * @param {Array<{name: string, path?: string}>} [props.breadcrumbs]
+ * @param {Array<{question: string, answer: string}>} [props.faqs]
+ * @param {string} [props.ogType] - "website" | "article" | "profile"
+ * @param {string} [props.serviceName] - For service schema
+ * @param {string} [props.serviceDesc] - For service schema
  */
 const SEO = ({
   title,
@@ -21,6 +26,10 @@ const SEO = ({
   ogImage,
   isHomePage = false,
   breadcrumbs = [],
+  faqs = [],
+  ogType,
+  serviceName,
+  serviceDesc,
 }) => {
   const metaTitle = title
     ? `${title} | ${seoConfig.siteName}`
@@ -31,6 +40,7 @@ const SEO = ({
     ? `${seoConfig.siteUrl}${canonical}`
     : seoConfig.siteUrl;
   const metaImage = ogImage || seoConfig.defaultImage;
+  const metaOgType = ogType || (isHomePage ? "website" : "website");
 
   // Compile JSON-LD schemas
   const schemas = [];
@@ -40,12 +50,19 @@ const SEO = ({
     schemas.push(seoConfig.getOrganizationSchema());
     schemas.push(seoConfig.getLocalBusinessSchema());
   } else {
-    // Add Organization for other pages as context
     schemas.push(seoConfig.getOrganizationSchema());
   }
 
   if (breadcrumbs && breadcrumbs.length > 0) {
     schemas.push(seoConfig.getBreadcrumbsSchema(breadcrumbs));
+  }
+
+  if (faqs && faqs.length > 0) {
+    schemas.push(seoConfig.getFAQSchema(faqs));
+  }
+
+  if (serviceName && serviceDesc) {
+    schemas.push(seoConfig.getServiceSchema(serviceName, serviceDesc));
   }
 
   return (
@@ -55,21 +72,37 @@ const SEO = ({
       <meta name="description" content={metaDescription} />
       <meta name="keywords" content={metaKeywords} />
       <link rel="canonical" href={metaCanonical} />
+      <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+      <meta name="author" content={companyDetails.name} />
+
+      {/* Geo Meta Tags for Local SEO */}
+      <meta name="geo.region" content="IN-TN" />
+      <meta name="geo.placename" content="Karaikudi, Sivaganga, Tamil Nadu, India" />
+      <meta name="geo.position" content={`${companyDetails.location.latitude};${companyDetails.location.longitude}`} />
+      <meta name="ICBM" content={`${companyDetails.location.latitude}, ${companyDetails.location.longitude}`} />
+
+      {/* Theme color */}
+      <meta name="theme-color" content="#0A2540" />
 
       {/* Open Graph Tags */}
-      <meta property="og:type" content={isHomePage ? "website" : "article"} />
+      <meta property="og:type" content={metaOgType} />
       <meta property="og:title" content={metaTitle} />
       <meta property="og:description" content={metaDescription} />
       <meta property="og:image" content={metaImage} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={`${seoConfig.siteName} - AC & Appliance Service`} />
       <meta property="og:url" content={metaCanonical} />
       <meta property="og:site_name" content={seoConfig.siteName} />
       <meta property="og:locale" content={seoConfig.locale} />
 
       {/* Twitter Card Tags */}
       <meta name="twitter:card" content={seoConfig.twitterCard} />
+      <meta name="twitter:site" content={seoConfig.twitterSite} />
       <meta name="twitter:title" content={metaTitle} />
       <meta name="twitter:description" content={metaDescription} />
       <meta name="twitter:image" content={metaImage} />
+      <meta name="twitter:image:alt" content={`${seoConfig.siteName} - AC Service`} />
 
       {/* Google Structured Data / JSON-LD */}
       {schemas.map((schema, index) => (

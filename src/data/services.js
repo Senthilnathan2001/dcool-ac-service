@@ -139,7 +139,7 @@ export const servicesData = [
     longDesc: "Dripping water from your indoor unit can damage wallpapers, paint, and electronic appliances below. Water leakage is caused by blocked drain lines, frozen coils, or poor unit installation angles. Our team flushes drain lines, seals cracks, and restores proper unit alignment to ensure smooth condensation drainage.",
     icon: "water-leakage",
     priceStarting: "₹600",
-    image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
     benefits: [
       "Stops water damage to walls, home furniture, and electronic systems.",
       "Eliminates pool water breeding mosquitoes or causing mold smells.",
@@ -172,7 +172,7 @@ export const servicesData = [
     longDesc: "Inverter air conditioners use complex PCB micro-controllers to regulate compressor speed. This makes them highly energy-efficient, but susceptible to voltage surges and sensor breakdowns. D Cool specializes in inverter AC board level diagnostic checks, communications troubleshooting, and high-precision repairs.",
     icon: "inverter",
     priceStarting: "₹650",
-    image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=800&q=80",
     benefits: [
       "Avoids expensive PCB replacement by repairing circuits at a fraction of the cost.",
       "Restores precise temperature control and energy savings.",
@@ -238,7 +238,7 @@ export const servicesData = [
     longDesc: "We provide professional repair and chemical wash services for top-load, front-load, fully automatic, and semi-automatic washing machines. Whether your machine is vibrating excessively, not draining water, or showing PCB error codes, our local mechanics will troubleshoot and fix the issue.",
     icon: "washing-machine",
     priceStarting: "₹600",
-    image: "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.pexels.com/photos/8774444/pexels-photo-8774444.jpeg?auto=compress&cs=tinysrgb&w=800",
     benefits: [
       "Cleans built-up scale, mold, and detergent residue from the tub.",
       "Fixes loud drum spinning sounds and belt vibrations.",

@@ -60,3 +60,61 @@
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
+
+/* Text selection color, matched to brand accent */
+::selection {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+
+/* Gradient headline text, for premium emphasis on key words */
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-accent) 0%, var(--color-accent-light) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Soft warm glow used behind hero art / CTA buttons for a premium feel */
+.glow-accent {
+  box-shadow: 0 0 0 1px rgba(255, 107, 53, 0.15), 0 20px 45px -15px rgba(255, 107, 53, 0.45);
+}
+
+/* Subtle dot-grid texture for section backgrounds (used sparingly) */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(10, 37, 64, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Gentle floating animation for decorative badges / icons */
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.animate-float {
+  animation: float-soft 4.5s ease-in-out infinite;
+}
+
+/* Shimmering skeleton-style highlight, handy for loading or premium badge accents */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.text-shimmer {
+  background: linear-gradient(90deg, currentColor 40%, rgba(255,255,255,0.85) 50%, currentColor 60%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 3.5s linear infinite;
+}
+
+/* Consistent, slightly springier default transition for interactive elements site-wide */
+a, button {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Improve image rendering crispness across the site */
+img {
+  image-rendering: -webkit-optimize-contrast;
+}

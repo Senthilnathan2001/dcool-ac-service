@@ -14,18 +14,14 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
         {/* Column 1: Brand Info & Socials */}
         <div className="flex flex-col gap-5">
-          <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-lg bg-accent flex items-center justify-center text-white font-extrabold text-lg">
-              D
-            </div>
-            <div>
-              <span className="font-extrabold text-white text-lg tracking-tight block leading-none">
-                {companyDetails.name}
-              </span>
-              <span className="text-[10px] text-accent font-bold uppercase tracking-widest leading-none">
-                Sales & Service
-              </span>
-            </div>
+          <div>
+            <img 
+              src="/images/logo.svg" 
+              alt="D Cool Service Center"
+              className="h-10 w-auto brightness-0 invert mb-1"
+              width="160"
+              height="40"
+            />
           </div>
           <p className="text-sm leading-relaxed text-slate-400">
             {companyDetails.description}

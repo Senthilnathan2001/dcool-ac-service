@@ -7,28 +7,67 @@ export const companyDetails = {
   owner: "Manikandan S",
   registrationNo: "SRG / Karaikudi / 155 / 2022",
   associationName: "Sivagangai District AC, Fridge Repairers Welfare Association",
-  description: "D Cool Service Center is Karaikudi's premier home appliance service center. Led by Manikandan S, we offer professional doorstep repair, installation, and gas charging for AC, Refrigerator, and Washing Machines.",
+  description: "D Cool Service Center is Karaikudi's #1 home appliance repair experts. 10+ years doorstep service for AC repair, refrigerator service & washing machine repair in Karaikudi, Sivaganga district.",
   phone: "+91 95002 52225",
   phoneRaw: "+919500252225",
   phoneSecondary: "+91 97519 47891",
   phoneSecondaryRaw: "+919751947891",
   email: "dcoolservicecenter@gmail.com",
   website: "https://dcoolservice.com",
-  logo: "https://dcoolservice.com/images/logo.png",
+  logo: "https://dcoolservice.com/images/logo.svg",
   web3formsKey: "", // Enter your Web3Forms Access Token here (e.g. "xxxx-xxxx-xxxx-xxxx")
   
   keywords: [
+    // Primary AC service keywords
     "AC Service in Karaikudi",
     "AC Repair in Karaikudi",
-    "Refrigerator Repair in Karaikudi",
-    "Washing Machine Service in Karaikudi",
-    "AC Gas Filling",
-    "Home Appliance Repair Karaikudi",
-    "D Cool Service Center",
+    "Air Conditioner Repair Karaikudi",
+    "AC Installation Karaikudi",
+    "Split AC Service Karaikudi",
     "Inverter AC Repair Karaikudi",
-    "Washing Machine Repair Karaikudi",
+    "AC Gas Filling Karaikudi",
+    "AC Gas Charging Karaikudi",
+    "AC Servicing Karaikudi",
+    // Refrigerator keywords
+    "Refrigerator Repair in Karaikudi",
+    "Fridge Repair Karaikudi",
     "Fridge Mechanic Karaikudi",
-    "Karaikudi AC Service"
+    "Double Door Fridge Repair Karaikudi",
+    "Refrigerator Gas Filling Karaikudi",
+    // Washing Machine keywords
+    "Washing Machine Service in Karaikudi",
+    "Washing Machine Repair Karaikudi",
+    "Front Load Washing Machine Repair Karaikudi",
+    "Top Load Washing Machine Repair Karaikudi",
+    // Home Appliance keywords
+    "Home Appliance Repair Karaikudi",
+    "Doorstep Appliance Service Karaikudi",
+    "Home Appliance Service Center Karaikudi",
+    // Brand + location keywords
+    "Daikin AC Service Karaikudi",
+    "LG AC Repair Karaikudi",
+    "Samsung AC Service Karaikudi",
+    "Voltas AC Service Karaikudi",
+    "Blue Star AC Repair Karaikudi",
+    "Carrier AC Service Karaikudi",
+    // Company name keywords
+    "D Cool Service Center",
+    "D Cool Service Center Karaikudi",
+    "DCool Service Karaikudi",
+    "Best AC Service Center Karaikudi",
+    // Local area keywords
+    "Karaikudi AC Service",
+    "Sivaganga AC Repair",
+    "Devakottai AC Service",
+    "Kottaiyur AC Repair",
+    // Service type keywords
+    "AC AMC Karaikudi",
+    "AC Annual Maintenance Contract Karaikudi",
+    "Emergency AC Repair Karaikudi",
+    "24 Hour AC Service Karaikudi",
+    "Doorstep AC Repair Karaikudi",
+    "AC Technician Karaikudi",
+    "HVAC Service Karaikudi"
   ],
 
   address: {

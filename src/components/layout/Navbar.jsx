@@ -41,18 +41,14 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-2 group focus:outline-none">
-          <div className="w-10 h-10 rounded-lg bg-accent flex items-center justify-center text-white font-extrabold shadow-sm group-hover:scale-105 transition-transform">
-            D
-          </div>
-          <div>
-            <span className={clsx("font-extrabold text-lg tracking-tight block leading-none", isScrolled ? "text-white" : "text-primary")}>
-              {companyDetails.name}
-            </span>
-            <span className="text-[10px] text-accent font-bold uppercase tracking-widest leading-none">
-              Sales & Service
-            </span>
-          </div>
+        <Link to="/" className="flex items-center group focus:outline-none" aria-label="D Cool Service Center Home">
+          <img 
+            src="/images/logo.svg" 
+            alt="D Cool Service Center Logo"
+            className={`h-10 w-auto transition-all duration-300 ${isScrolled ? "brightness-0 invert" : ""}`}
+            width="160"
+            height="40"
+          />
         </Link>
 
         {/* Desktop Menu */}

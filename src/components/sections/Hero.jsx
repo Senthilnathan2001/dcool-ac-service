@@ -24,10 +24,10 @@ const Hero = () => {
     <section className="relative min-h-[90vh] flex items-center bg-primary text-white overflow-hidden py-12 md:py-20 select-none">
       {/* Background image & dark gradient overlay */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-25 z-0" 
-        style={{ backgroundImage: `url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1920&q=80')` }}
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-30 z-0" 
+        style={{ backgroundImage: `url('/images/hero-bg.jpg')` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary to-transparent opacity-95 z-0" />
+      <div className="absolute inset-0 bg-gradient-to-r from-primary-dark via-primary to-primary/60 opacity-95 z-0" />
       
       {/* Visual neon ambient gradients */}
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] rounded-full bg-cyan-500/10 blur-3xl -z-5" />
@@ -55,7 +55,7 @@ const Hero = () => {
             variants={itemVariants} 
             className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight"
           >
-            Stay Cool with Karaikudi's <span className="text-accent">Expert HVAC</span> Services
+            Stay Cool with Karaikudi's <span className="text-gradient">Expert HVAC</span> Services
           </motion.h1>
 
           <motion.p 
@@ -67,7 +67,7 @@ const Hero = () => {
 
           {/* CTA Buttons */}
           <motion.div variants={itemVariants} className="flex flex-wrap gap-4 mb-10 w-full sm:w-auto">
-            <Button variant="accent" onClick={callNow} icon={FiPhoneCall} className="w-full sm:w-auto text-center justify-center">
+            <Button variant="accent" onClick={callNow} icon={FiPhoneCall} className="w-full sm:w-auto text-center justify-center glow-accent">
               Book Doorstep Repair
             </Button>
             <Link to="/services" className="w-full sm:w-auto">

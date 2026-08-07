@@ -10,14 +10,14 @@ const GalleryPreview = () => {
       id: 1,
       title: "Split AC Installation",
       location: "Sekkalai, Karaikudi",
-      image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80",
+      image: "/images/ac-installation.jpg",
       tag: "Air Conditioner"
     },
     {
       id: 2,
       title: "Washing Machine Drum Fix",
       location: "Kottaiyur, Karaikudi",
-      image: "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=600&q=80",
+      image: "https://images.pexels.com/photos/8774555/pexels-photo-8774555.jpeg?auto=compress&cs=tinysrgb&w=600",
       tag: "Washing Machine"
     },
     {
@@ -29,9 +29,9 @@ const GalleryPreview = () => {
     },
     {
       id: 4,
-      title: "Inverter AC PCB Troubleshooting",
+      title: "Inverter AC Gas Charging",
       location: "Devakottai Road, Karaikudi",
-      image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80",
+      image: "/images/ac-gas-charging.jpg",
       tag: "Air Conditioner"
     }
   ];

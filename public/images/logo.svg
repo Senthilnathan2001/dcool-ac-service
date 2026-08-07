@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" fill="none">
+  <!-- Snowflake / AC Vent Icon -->
+  <g transform="translate(6, 6)">
+    <!-- Outer hexagon -->
+    <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" fill="#0A2540" opacity="0.08"/>
+    <!-- Center circle -->
+    <circle cx="24" cy="24" r="8" fill="#0A2540"/>
+    <!-- Snowflake arms -->
+    <line x1="24" y1="6" x2="24" y2="42" stroke="#0A2540" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="6" y1="15" x2="42" y2="33" stroke="#0A2540" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="6" y1="33" x2="42" y2="15" stroke="#0A2540" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Snowflake tips -->
+    <circle cx="24" cy="6" r="2" fill="#FF6B35"/>
+    <circle cx="24" cy="42" r="2" fill="#FF6B35"/>
+    <circle cx="6" cy="15" r="2" fill="#FF6B35"/>
+    <circle cx="42" cy="33" r="2" fill="#FF6B35"/>
+    <circle cx="6" cy="33" r="2" fill="#FF6B35"/>
+    <circle cx="42" cy="15" r="2" fill="#FF6B35"/>
+    <!-- Center dot -->
+    <circle cx="24" cy="24" r="4" fill="white"/>
+    <circle cx="24" cy="24" r="2" fill="#FF6B35"/>
+  </g>
+  <!-- "DCool" wordmark -->
+  <text x="60" y="34" font-family="'Outfit', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="26" fill="#0A2540" letter-spacing="-0.5">DCool</text>
+  <!-- "SERVICE" subtitle -->
+  <text x="61" y="49" font-family="'Outfit', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="11" fill="#FF6B35" letter-spacing="3">SERVICE</text>
+  <!-- Orange accent underline below DCool -->
+  <rect x="60" y="37" width="80" height="2" rx="1" fill="#FF6B35" opacity="0.3"/>
+</svg>

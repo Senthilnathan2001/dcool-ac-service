@@ -1,6 +1,15 @@
-import React, { lazy, Suspense } from "react";
-import { Routes, Route } from "react-router-dom";
+import React, { lazy, Suspense, useEffect } from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
 import Layout from "../components/layout/Layout";
+
+// Scroll to top on every route change (fixes SPA scroll position persistence bug)
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [pathname]);
+  return null;
+};
 
 // Lazy load pages for performance optimization
 const Home = lazy(() => import("../pages/Home"));
@@ -28,6 +37,7 @@ const PageLoader = () => (
 const AppRoutes = () => {
   return (
     <Layout>
+      <ScrollToTop />
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route path="/" element={<Home />} />

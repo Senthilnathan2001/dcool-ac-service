@@ -62,9 +62,10 @@ const Pricing = () => {
   return (
     <>
       <SEO
-        title="Service Pricing Tariff"
-        description="Check transparent doorstep repair tariff cards authorized by Sivagangai Association for AC, fridge, and washing machine services in Karaikudi."
+        title="Transparent AC & Appliance Repair Pricing in Karaikudi | D Cool Service"
+        description="View official association-authorized service pricing for AC repair, gas charging, refrigerator repair, and washing machine servicing in Karaikudi. No hidden fees — D Cool Service Center."
         canonical="/pricing"
+        keywords="AC repair price Karaikudi, AC gas charging cost Karaikudi, refrigerator repair cost Karaikudi, washing machine repair price Karaikudi, D Cool service tariff"
         breadcrumbs={breadcrumbs}
       />
 
@@ -344,45 +345,70 @@ const Pricing = () => {
       </section>
 
       {/* "Need Help Choosing a Service?" bottom section */}
-      <section className="py-16 md:py-24 bg-neutral-light select-none border-t border-slate-100">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
-          <div className="p-4 bg-primary/5 text-accent rounded-3xl mb-6">
-            <FiHelpCircle className="w-8 h-8 sm:w-10 sm:h-10" />
-          </div>
-
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-primary mb-3">
-            Need Help Choosing a Service?
-          </h3>
-          
-          <p className="text-sm sm:text-base text-slate-300 mb-8 max-w-lg leading-relaxed font-semibold">
-            Not sure if your AC needs a normal cleaning or a full chemical jet-wash? Or which gas is inside your double-door fridge? Our diagnostics help desk can assist you over phone or WhatsApp.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
-            <Button 
-              variant="primary" 
-              onClick={callNow} 
-              icon={FiPhoneCall}
-              className="w-full sm:w-auto font-bold py-3.5"
-            >
-              Call Now
-            </Button>
-            <Button 
-              variant="accent" 
-              onClick={() => openWhatsApp("Hi D Cool, I have some questions about appliance repair pricing.")} 
-              icon={FaWhatsapp}
-              className="w-full sm:w-auto font-bold py-3.5"
-            >
-              WhatsApp Us
-            </Button>
-            <Button 
-              variant="outline" 
-              onClick={handleBookService} 
-              icon={FiCalendar}
-              className="w-full sm:w-auto font-bold border-slate-200 hover:bg-slate-100"
-            >
-              Book a Service
-            </Button>
+      <section className="py-16 md:py-20 bg-primary text-white select-none">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            {/* Left content */}
+            <div className="space-y-5">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent px-3 py-1 bg-accent/20 border border-accent/30 rounded-full">
+                <FiHelpCircle className="w-3.5 h-3.5" />
+                Expert Consultation
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                Not Sure Which Service You Need?
+              </h2>
+              <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Not sure if your AC needs a normal cleaning or a full chemical jet-wash? Or which gas is inside your double-door fridge? Our diagnostics help desk can assist you over phone or WhatsApp — for free.
+              </p>
+              <ul className="space-y-2">
+                {["Free pre-service consultation by phone", "Expert advice on which service is best for your appliance", "Transparent pricing — no surprises on-site"].map((item, idx) => (
+                  <li key={idx} className="flex items-center gap-2.5 text-sm text-slate-200 font-medium">
+                    <span className="w-5 h-5 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center flex-shrink-0">
+                      <FiCheck className="w-3 h-3" />
+                    </span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {/* Right CTA */}
+            <div className="bg-white/5 border border-white/10 rounded-3xl p-7 space-y-4">
+              <div className="flex items-center gap-3 mb-2">
+                <div className="w-10 h-10 bg-accent/20 text-accent rounded-2xl flex items-center justify-center">
+                  <FiCalendar className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="font-extrabold text-white text-base">Book a Service Today</p>
+                  <p className="text-slate-400 text-xs">Same-day technician available</p>
+                </div>
+              </div>
+              <div className="flex flex-col gap-3">
+                <Button 
+                  variant="accent" 
+                  onClick={callNow} 
+                  icon={FiPhoneCall}
+                  className="w-full font-bold py-3.5 justify-center shadow-md shadow-accent/20"
+                >
+                  Call Now: +91 95002 52225
+                </Button>
+                <Button 
+                  variant="outline"
+                  onClick={() => openWhatsApp("Hi D Cool, I have some questions about appliance repair pricing.")}
+                  icon={FaWhatsapp}
+                  className="w-full font-bold py-3.5 justify-center border-white/30 text-white hover:bg-white/10"
+                >
+                  WhatsApp Chat
+                </Button>
+                <Button 
+                  variant="outline"
+                  onClick={handleBookService} 
+                  icon={FiCalendar}
+                  className="w-full font-bold py-3 justify-center border-white/20 text-slate-300 hover:bg-white/10 hover:text-white text-sm"
+                >
+                  Fill Booking Form
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </section>

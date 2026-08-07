@@ -10,7 +10,7 @@ const EmergencyACService = () => {
   return (
     <section className="py-16 md:py-20 select-none relative overflow-hidden bg-[#0A2540]">
       {/* Visual background details */}
-      <div className="absolute inset-0 bg-cover bg-center opacity-10" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80')` }} />
+      <div className="absolute inset-0 bg-cover bg-center opacity-10" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1621905252507-b354bc25edac?auto=format&fit=crop&w=1200&q=80')` }} />
       <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-accent/20 blur-3xl pointer-events-none" />
       <div className="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-orange-500/10 blur-3xl pointer-events-none" />
 
