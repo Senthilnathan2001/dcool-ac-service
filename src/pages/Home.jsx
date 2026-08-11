@@ -20,8 +20,8 @@ const Home = () => {
     <>
       {/* Centralized SEO component supplying Homepage Structured Data schema */}
       <SEO 
-        isHomePage={true} 
-        title="D Cool Service Center | #1 AC Repair & Service in Karaikudi, Tamil Nadu"
+        isHomePage={true}
+        canonical="/"
         description="D Cool Service Center — Karaikudi's most trusted doorstep AC repair, installation, gas charging, refrigerator & washing machine service. 10+ years, 3800+ happy customers. Call +91 95002 52225."
         keywords="AC service Karaikudi, AC repair Karaikudi, air conditioner repair Karaikudi, refrigerator repair Karaikudi, washing machine service Karaikudi, D Cool Service Center, home appliance service Karaikudi"
       />

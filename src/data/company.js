@@ -76,7 +76,7 @@ export const companyDetails = {
     state: "Tamil Nadu",
     zipCode: "630003",
     country: "India",
-    fullAddress: "2 Soodamanipuram, Karaikudi, Tamil Nadu 630001"
+    fullAddress: "2 Soodamanipuram, Karaikudi, Tamil Nadu 630003"
   },
 
   businessHours: [

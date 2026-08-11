@@ -1,16 +1,27 @@
 {
-  "short_name": "DCool",
+  "short_name": "D Cool",
   "name": "D Cool Service Center",
+  "description": "Karaikudi's trusted doorstep AC repair, refrigerator & washing machine service center.",
+  "lang": "en",
   "icons": [
     {
       "src": "favicon.svg",
       "type": "image/svg+xml",
-      "sizes": "any"
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
     }
   ],
   "start_url": "/",
+  "scope": "/",
   "background_color": "#F8FAFC",
   "theme_color": "#0A2540",
   "display": "standalone",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "categories": ["business", "utilities"]
 }
