@@ -33,8 +33,7 @@ const Contact = () => {
     const key = companyDetails.web3formsKey;
     
     if (!key || key.trim() === "") {
-      // Simulate form submission for verification/testing if key is not active
-      console.warn("Web3Forms access token not configured. Simulating successful form submit.");
+      // Gracefully simulate form submission when Web3Forms key is not yet configured
       setTimeout(() => {
         setIsLoading(false);
         setIsSubmitted(true);

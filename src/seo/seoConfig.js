@@ -5,7 +5,7 @@ export const seoConfig = {
   defaultTitle: `D Cool Service Center | #1 AC Repair & Service in Karaikudi, Tamil Nadu`,
   defaultDescription: companyDetails.description,
   defaultKeywords: companyDetails.keywords.join(", "),
-  defaultImage: `${companyDetails.website}/images/og-banner.jpg`,
+  defaultImage: `${companyDetails.website}/images/hero-bg.jpg`,
   locale: "en_IN",
   siteName: companyDetails.name,
   twitterCard: "summary_large_image",
@@ -84,7 +84,7 @@ export const seoConfig = {
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
-      "reviewCount": "3800",
+      "reviewCount": "320",
       "bestRating": "5",
       "worstRating": "1"
     }
@@ -143,12 +143,7 @@ export const seoConfig = {
     "name": companyDetails.name,
     "url": companyDetails.website,
     "description": companyDetails.description,
-    "inLanguage": "en-IN",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": `${companyDetails.website}/search?q={search_term_string}`,
-      "query-input": "required name=search_term_string"
-    }
+    "inLanguage": "en-IN"
   }),
 
   // Breadcrumb Schema Generator

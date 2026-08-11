@@ -8,7 +8,7 @@ import { callNow } from "../utils/helpers";
 const NotFound = () => {
   return (
     <>
-      <SEO title="Page Not Found" canonical="/404" />
+      <SEO title="Page Not Found" noIndex={true} />
       <section className="relative min-h-[75vh] flex items-center justify-center bg-primary text-white overflow-hidden py-16 select-none">
         
         {/* Background Gradients */}
@@ -22,13 +22,13 @@ const NotFound = () => {
             Oops! The link you followed might be broken or the page has been moved. Use the options below to navigate back safely.
           </p>
 
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link to="/" className="w-full sm:w-auto">
-              <Button variant="accent" icon={FiHome} className="w-full justify-center">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link to="/">
+              <Button variant="accent" icon={FiHome}>
                 Back to Home
               </Button>
             </Link>
-            <Button variant="outline" onClick={callNow} icon={FiPhoneCall} className="border-white text-white hover:bg-white hover:text-primary w-full justify-center">
+            <Button variant="outline" onClick={callNow} icon={FiPhoneCall} className="border-white text-white hover:bg-white hover:text-primary">
               Call Support
             </Button>
           </div>

@@ -25,6 +25,7 @@ const SEO = ({
   canonical,
   ogImage,
   isHomePage = false,
+  noIndex = false,
   breadcrumbs = [],
   faqs = [],
   ogType,
@@ -40,7 +41,7 @@ const SEO = ({
     ? `${seoConfig.siteUrl}${canonical}`
     : seoConfig.siteUrl;
   const metaImage = ogImage || seoConfig.defaultImage;
-  const metaOgType = ogType || (isHomePage ? "website" : "website");
+  const metaOgType = ogType || "website";
 
   // Compile JSON-LD schemas
   const schemas = [];
@@ -72,7 +73,7 @@ const SEO = ({
       <meta name="description" content={metaDescription} />
       <meta name="keywords" content={metaKeywords} />
       <link rel="canonical" href={metaCanonical} />
-      <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+      <meta name="robots" content={noIndex ? "noindex, nofollow" : "index, follow, max-snippet:-1, max-image-preview:large"} />
       <meta name="author" content={companyDetails.name} />
 
       {/* Geo Meta Tags for Local SEO */}

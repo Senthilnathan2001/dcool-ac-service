@@ -1,12 +1,9 @@
 User-agent: *
 Allow: /
 
-# Disallow admin/private paths
+# Disallow admin and private paths
 Disallow: /admin/
-Disallow: /*.json$
+Disallow: /api/
 
-# Sitemap
+# Sitemap location
 Sitemap: https://dcoolservice.com/sitemap.xml
-
-# Crawl delay for politeness
-Crawl-delay: 1
